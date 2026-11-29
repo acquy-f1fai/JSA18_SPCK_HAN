@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9ff">
-  <meta name="description" content="Lưu hồ sơ demo để dùng trong trải nghiệm Worknest.">
-  <title>Hồ sơ Worknest</title>
+  <meta name="description" content="Chọn đăng nhập hoặc tạo tài khoản Worknest.">
+  <title>Tài khoản Worknest</title>
   <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
 </head>
@@ -28,11 +28,28 @@
     <button class="mobile-menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="header-actions">
       <a class="notification" href="my-applications.html" aria-label="Đơn ứng tuyển"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></a>
-      <a class="button button-quiet" href="account.html?mode=login">Đăng nhập</a>
-      <a class="button button-primary button-small" href="account.html?mode=register">Đăng ký <span aria-hidden="true">↗</span></a>
+      <a class="button button-quiet" href="login.html">Đăng nhập</a>
+      <a class="button button-primary button-small" href="register.html">Đăng ký <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-    <main id="page-content"><noscript>Trang này cần JavaScript để hiển thị hồ sơ demo.</noscript></main>
+    <main id="page-content">
+      <section class="auth-page"><div class="auth-layout">
+        <aside class="auth-brand-panel">
+          <a class="auth-brand" href="index.html"><img src="image/icons/worknest-logo.png" alt=""><strong>Worknest</strong></a>
+          <p class="auth-kicker">TÀI KHOẢN CỦA BẠN</p><h1>Sẵn sàng cho cơ hội tiếp theo?</h1>
+          <p class="auth-intro">Worknest đồng hành cùng bạn trên hành trình tìm việc và phát triển sự nghiệp.</p>
+          <div class="auth-points"><span><b>01</b> Tìm công việc yêu thích</span><span><b>02</b> Chuẩn bị hồ sơ cá nhân</span><span><b>03</b> Theo dõi hành trình nghề nghiệp</span></div>
+          <a class="auth-back-link" href="find-jobs.html">Khám phá việc làm <span>→</span></a>
+        </aside>
+        <div class="auth-main">
+          <div class="auth-heading"><p class="static-kicker">WORKNEST</p><h2>Bạn muốn bắt đầu thế nào?</h2><p>Chọn một mục để tiếp tục.</p></div>
+          <div class="auth-entry-links">
+            <a class="auth-entry-link" href="login.html"><span class="auth-entry-number">01</span><span class="auth-entry-copy"><strong>Đăng nhập</strong><small>Tiếp tục với tài khoản Worknest</small></span><span class="auth-entry-arrow" aria-hidden="true">→</span></a>
+            <a class="auth-entry-link" href="register.html"><span class="auth-entry-number">02</span><span class="auth-entry-copy"><strong>Tạo tài khoản</strong><small>Bắt đầu hành trình nghề nghiệp mới</small></span><span class="auth-entry-arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div></section>
+    </main>
     <footer class="site-footer">
     <div class="footer-main section-wrap">
       <a class="brand footer-brand" href="index.html"><span class="brand-mark"><img src="image/icons/worknest-logo.png" alt=""></span><span class="brand-copy"><strong>Worknest</strong><small>Find your place. Build your future.</small></span></a>
