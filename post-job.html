@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9ff">
+  <meta name="description" content="Tạo tin tuyển dụng mẫu trên Worknest.">
+  <title>Đăng tin tuyển dụng — Worknest</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="features.css">
+  <script src="app.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body><div class="site-shell">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="image/icons/worknest-logo.png" alt=""></span><span class="brand-copy"><strong>Worknest</strong><small>Connecting Talent With Opportunity.</small></span></a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+  <a class="nav-link" data-page="home" href="index.html"><span class="nav-symbol" aria-hidden="true">⌂</span>Trang chủ</a>
+  <a class="nav-link" data-page="jobs" href="find-jobs.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.5 4.5"/></svg>Tìm việc</a>
+  <a class="nav-link" data-page="categories" href="categories.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>Ngành nghề</a>
+  <a class="nav-link" data-page="companies" href="companies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4v16M12 10h8v10M2.5 20h19"/><path d="M7.5 9.5h1M7.5 13h1M7.5 16.5h1M15.5 13h1M15.5 16.5h1"/></svg>Doanh nghiệp</a>
+  <a class="nav-link" data-page="guides" href="career-advice.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-.9 5.6-.5 8 1.2v13c-2.4-1.7-5-2.1-8-1.2zM20 5.5c-3-.9-5.6-.5-8 1.2v13c2.4-1.7 5-2.1 8-1.2z"/></svg>Cẩm nang</a>
+</nav>
+    <button class="mobile-menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="header-actions">
+  <a class="notification" href="my-applications.html" aria-label="Đơn ứng tuyển"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></a>
+  <a class="button button-quiet" href="login.html">Đăng nhập</a>
+  <a class="button button-primary button-small" href="register.html">Đăng ký <span aria-hidden="true">↗</span></a>
+</div>
+  </header>
+  <main id="page-content"><section class="static-page post-job-page">
+    <div class="static-heading"><p class="static-kicker">DÀNH CHO NHÀ TUYỂN DỤNG</p><h1>Chia sẻ cơ hội với ứng viên</h1><p>Điền thông tin để thêm một tin tuyển dụng mẫu vào bộ dữ liệu trên thiết bị này.</p></div>
+    <div class="post-job-layout"><form id="post-job-form" class="static-card simple-form">
+      <label>Chức danh<input name="title" required minlength="3" placeholder="Ví dụ: Chuyên viên Marketing"></label>
+      <div class="form-two-columns"><label>Tên doanh nghiệp<input name="company" required minlength="2"></label><label>Địa điểm<input name="city" required placeholder="Hà Nội, Đà Nẵng..."></label></div>
+      <div class="form-two-columns"><label>Lĩnh vực<select name="category" required><option value="">Chọn lĩnh vực</option><option value="technology">Công nghệ thông tin</option><option value="business">Kinh doanh – Marketing</option><option value="design">Thiết kế – Sáng tạo</option><option value="health">Y tế – Sức khỏe</option><option value="engineering">Kỹ thuật</option><option value="education">Giáo dục</option><option value="finance">Tài chính – Ngân hàng</option><option value="media">Truyền thông – Giải trí</option></select></label><label>Loại công việc<select name="type" required><option value="">Chọn hình thức</option><option>Toàn thời gian</option><option>Bán thời gian</option><option>Hybrid</option><option>Remote</option></select></label></div>
+      <div class="form-two-columns"><label>Mức lương<input name="salary" required placeholder="18–25 triệu"></label><label>Kinh nghiệm<input name="level" required placeholder="1–3 năm kinh nghiệm"></label></div>
+      <label>Mô tả công việc<textarea name="description" rows="5" minlength="30" required></textarea></label>
+      <label>Yêu cầu<textarea name="requirements" rows="4" required></textarea></label>
+      <label>Quyền lợi<textarea name="benefits" rows="3" required></textarea></label>
+      <p class="demo-data-note">Tin đăng chỉ được lưu trong trình duyệt này; website chưa có máy chủ hoặc quy trình duyệt thật.</p>
+      <button class="button button-primary" type="submit">Lưu tin mẫu <span>→</span></button><p class="form-status" aria-live="polite"></p>
+    </form><aside class="static-card post-job-aside"><p class="static-kicker">TRƯỚC KHI ĐĂNG</p><h2>Viết tin rõ ràng, hữu ích</h2><p>Nêu cụ thể trách nhiệm, kinh nghiệm cần thiết, hình thức làm việc và quyền lợi.</p><h3>Thông tin mẫu</h3><p>Các tin do bạn tạo trong bản demo xuất hiện tại trang Tìm việc và mục quản lý việc làm của admin demo.</p><a class="static-link" href="companies.html">Khám phá doanh nghiệp <span>→</span></a></aside></div>
+  </section></main>
+  <footer class="site-footer"><div class="footer-main section-wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><img src="image/icons/worknest-logo.png" alt=""></span><span class="brand-copy"><strong>Worknest</strong><small>Connecting Talent With Opportunity.</small></span></a><div class="footer-links"><a href="about-us.html">Về Worknest</a><a href="career-advice.html">Cẩm nang nghề nghiệp</a><a href="contact.html">Liên hệ</a></div></div><div class="footer-bottom section-wrap"><span>© 2026 Worknest · Dữ liệu minh họa</span></div></footer>
+</div></body></html>

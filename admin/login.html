@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f3ff">
+  <title>Worknest Admin · Demo</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../features.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="admin-login-page">
+  <main class="admin-login-card">
+    <a class="admin-brand" href="../index.html"><img src="../image/icons/worknest-logo.png" alt=""><span>Worknest <small>Admin demo</small></span></a>
+    <p class="admin-kicker">KHU VỰC QUẢN TRỊ</p>
+    <h1>Mở bảng quản trị</h1>
+    <p>Đây là giao diện demo phía trình duyệt. Không có tài khoản quản trị hoặc xác thực máy chủ.</p>
+    <form id="admin-login-form" class="simple-form">
+      <label>Email demo<input type="email" name="email" placeholder="admin@example.test" required></label>
+      <label>Mật khẩu demo<input type="password" name="password" placeholder="Nhập bất kỳ giá trị nào" required minlength="4"></label>
+      <button class="button button-primary" type="submit">Mở admin demo <span>→</span></button>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+    <p class="admin-login-note">Phiên demo chỉ áp dụng trong tab trình duyệt hiện tại. Các dữ liệu quản trị dùng localStorage.</p>
+    <a class="admin-back-link" href="../index.html">← Quay về Worknest</a>
+  </main>
+</body>
+</html>

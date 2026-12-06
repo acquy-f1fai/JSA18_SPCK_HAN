@@ -1,18 +1,18 @@
 :root {
-  --navy: #182b49;
-  --blue: #2457bd;
-  --blue-soft: #eef4ff;
-  --sky: #8bd4e9;
-  --mint: #85c6a2;
-  --pink: #f1a7b9;
-  --coral: #ed806f;
+  --navy: #243b82;
+  --blue: #5575e8;
+  --blue-soft: #eef2ff;
+  --sky: #a9d8eb;
+  --mint: #a5cfb5;
+  --pink: #efabc0;
+  --coral: #e88975;
   --gold: #ffd56a;
-  --lavender: #b6a5ed;
-  --ink-soft: #64748b;
-  --line: #e2e8f0;
+  --lavender: #dfe5ff;
+  --ink-soft: #75809a;
+  --line: #e2e7f1;
   --paper: #ffffff;
-  font-family: "Be Vietnam Pro", Arial, sans-serif;
-  color: var(--navy);
+  font-family: "Inter", Arial, sans-serif;
+  color: #202a40;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -26,8 +26,8 @@ html {
 }
 body {
   margin: 0;
-  background: #f7f8fa;
-  color: var(--navy);
+  background: #ffffff;
+  color: #202a40;
 }
 a {
   color: inherit;
@@ -45,7 +45,7 @@ a {
   overflow: hidden;
 }
 .section-wrap {
-  width: min(1440px, calc(100% - 48px));
+  width: min(1185px, calc(100% - 48px));
   margin-inline: auto;
 }
 .sr-only {
@@ -61,7 +61,7 @@ a {
 .site-header {
   height: 84px;
   width: 100%;
-  padding: 0 max(28px, calc((100% - 1480px) / 2));
+  padding: 0 max(20px, calc((100% - 1185px) / 2));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -261,8 +261,8 @@ a {
 .hero-art {
   position: absolute;
   z-index: -2;
-  inset: 18px max(24px, calc((100% - 1440px) / 2)) 18px auto;
-  width: 46%;
+  inset: 18px max(24px, calc((100% - 1185px) / 2)) 18px auto;
+  width: 44%;
   overflow: hidden;
   border-radius: 20px;
 }
@@ -275,7 +275,7 @@ a {
   filter: saturate(0.78);
 }
 .hero-copy {
-  width: min(1440px, calc(100% - 48px));
+  width: min(1185px, calc(100% - 48px));
   margin-inline: auto;
   padding-left: 28px;
   position: relative;

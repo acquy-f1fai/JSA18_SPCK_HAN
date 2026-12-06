@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f3ff">
+  <title>Quản trị Worknest · Demo</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../features.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="../app.js" defer></script>
+  <script src="admin.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="admin-page">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="../index.html"><img src="../image/icons/worknest-logo.png" alt=""><span>Worknest <small>Admin demo</small></span></a>
+      <p class="admin-nav-label">QUẢN TRỊ</p>
+      <nav aria-label="Điều hướng quản trị">
+        <a href="index.html?view=dashboard" data-view="dashboard">Tổng quan</a>
+        <a href="index.html?view=users" data-view="users">Người dùng</a>
+        <a href="index.html?view=jobs" data-view="jobs">Việc làm</a>
+        <a href="index.html?view=companies" data-view="companies">Doanh nghiệp</a>
+        <a href="index.html?view=applications" data-view="applications">Ứng tuyển</a>
+        <a href="index.html?view=reports" data-view="reports">Báo cáo</a>
+        <a href="index.html?view=settings" data-view="settings">Cài đặt</a>
+      </nav>
+      <div class="admin-sidebar-bottom"><a href="../index.html">← Về Worknest</a><button type="button" id="admin-logout">Đăng xuất admin</button></div>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-topbar"><div><p class="admin-kicker">WORKNEST · BẢN DEMO</p><h1 id="admin-page-title">Tổng quan</h1></div><span class="demo-badge">Dữ liệu trên thiết bị</span></header>
+      <div id="admin-content" aria-live="polite"></div>
+      <p class="admin-disclaimer">Bảng quản trị mẫu chạy trong trình duyệt. Không thay thế quyền truy cập backend hoặc dữ liệu thật.</p>
+    </main>
+  </div>
+</body>
+</html>
